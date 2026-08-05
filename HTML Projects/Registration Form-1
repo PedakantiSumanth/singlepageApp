@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Pedakanti Sumanth Portal</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body style="background-color: lightgreen;">
+<div class="container">
+<div class="left">
+<h1>Pedakanti Sumanth Portal</h1>
+<p>Welcome to my Registration Portal</p>
+<br>
+<a href="HTML(lab-1).html">
+<p>
+<button>Registration</button> </p>
+</a>
+</div>
+<div class="right">
+<img src="file:///C:/Users/Samir/Downloads/download.jpeg" alt="Profile">
+</div>
+s</div>
+</body>
+</html>
